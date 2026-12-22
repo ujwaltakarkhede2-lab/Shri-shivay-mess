@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>श्री शिवाय मेस</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f4ed;color:#202820}
+header{background:#123d30;color:white;padding:22px 16px;text-align:center}
+header h1{font-size:27px;margin-bottom:7px}
+header p{color:#e6d6a5}
+nav{background:#1c503e;padding:12px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:38px 15px;background:#e8eee8}
+.hero h2{color:#174b38;font-size:25px;margin-bottom:12px}
+.hero p{line-height:1.6}
+.container{max-width:900px;margin:25px auto;padding:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:white;border-radius:13px;padding:22px;box-shadow:0 3px 14px #00000012;border-top:4px solid #c5a45b}
+.card h3{color:#174b38;margin-bottom:12px}
+button{background:#174b38;color:white;border:0;padding:12px 18px;border-radius:7px;font-size:15px;cursor:pointer;margin-top:12px}
+button:hover{background:#c09a45}
+input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:7px}
+.panel{background:white;padding:22px;border-radius:12px;margin-top:20px}
+footer{text-align:center;background:#123d30;color:white;padding:20px;margin-top:35px}
+.small{font-size:13px;color:#666;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>श्री शिवाय मेस</h1>
+<p>स्वच्छ, चविष्ट आणि घरगुती जेवण</p>
+</header>
+
+<nav>
+<a href="#home">मुख्यपृष्ठ</a>
+<a href="#login">Login</a>
+<a href="#services">सेवा</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>आपले स्वागत आहे!</h2>
+<p>श्री शिवाय मेसमध्ये आपले मनःपूर्वक स्वागत.<br>
+आपल्या जेवणाची आणि व्यवस्थापनाची संपूर्ण माहिती एका ठिकाणी.</p>
+</section>
+
+<div class="container">
+<h2 id="services" style="color:#174b38;margin-bottom:18px">आमच्या सेवा</h2>
+<div class="cards">
+<div class="card">
+<h3>🍱 जेवण व्यवस्था</h3>
+<p>मासिक जेवण योजना आणि मेनूची माहिती.</p>
+</div>
+<div class="card">
+<h3>📅 उपस्थिती</h3>
+<p>दैनंदिन उपस्थितीची माहिती.</p>
+</div>
+<div class="card">
+<h3>💳 बिलिंग</h3>
+<p>मासिक बिल आणि पेमेंटची माहिती.</p>
+</div>
+</div>
+
+<div class="panel" id="login">
+<h2 style="color:#174b38">Login करा</h2>
+<p>आपल्या खात्यानुसार Login निवडा.</p>
+
+<div class="cards" style="margin-top:18px">
+<div class="card">
+<h3>👨‍💼 Owner Login</h3>
+<input type="text" placeholder="Owner Username">
+<input type="password" placeholder="Password">
+<button onclick="demo()">Login</button>
+</div>
+<div class="card">
+<h3>👤 Customer Login</h3>
+<input type="text" placeholder="Customer Username">
+<input type="password" placeholder="Password">
+<button onclick="demo()">Login</button>
+</div>
+</div>
+<p class="small">टीप: हे सध्या डिझाइन डेमो आहे. खरे Login आणि सुरक्षित Database पुढील टप्प्यात जोडू.</p>
+</div>
+</div>
+
+<footer>
+<h3>श्री शिवाय मेस</h3>
+<p>आपली सेवा, आमचा विश्वास!</p>
+<p class="small" style="color:#ddd">© 2026 श्री शिवाय मेस</p>
+</footer>
+
+<script>
+function demo(){
+alert("Login सुविधा पुढील टप्प्यात सुरू केली जाईल.");
+}
+</script>
+</body>
+</html>
